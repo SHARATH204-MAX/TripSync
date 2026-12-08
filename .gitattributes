@@ -1,0 +1,6 @@
+# Normalise line endings in the repository, convert on checkout per platform.
+* text=auto
+
+# Shell scripts must stay LF even on Windows (more specific rule wins).
+tripsync/mvnw text eol=lf
+*.cmd text eol=crlf
